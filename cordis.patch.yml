@@ -1,0 +1,14 @@
+- insert:
+    - id: apple-research-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: apple_research
+        transport: stdio
+        command: node
+        args:
+          - /Users/moustacher/Documents/deepseek-harness/default-workspace/plugins/dsh-apple-research/server.mjs
+        env:
+          APPLE_RESEARCH_CACHE: /Users/moustacher/.dsh/apple-research
+        startupTimeoutMs: 15000
+        toolCallTimeoutMs: 120000
+        failOnStartupError: true
